@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Élan Fitness, salle de sport à Casablanca : musculation, yoga, cardio et boxe fitness avec des coachs diplômés. Réservez votre cours d'essai gratuit.">
-    <title>Élan Fitness | Salle de sport à Casablanca</title>
+        content="Contactez Élan Fitness à Casablanca : téléphone, email, adresse et formulaire de contact pour réserver votre cours d'essai gratuit.">
+    <title>Contact | Élan Fitness</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,26 +21,21 @@
 <body>
 
     <header class="en-tete">
-        <header class="en-tete">
-            <div class="conteneur en-tete-contenu">
-                <a href="#accueil" class="logo"><img src="img/elan-fitness-logo-transparent.png" alt="logo"></a>
+        <div class="conteneur en-tete-contenu">
+            <a href="index.html" class="logo"><img src="img/elan-fitness-logo-transparent.png" alt="Élan Fitness"></a>
 
-                <nav aria-label="Navigation principale">
-                    <ul class="menu">
-                        <li><a href="index.html">Accueil</a></li>
-                        <li><a href="a-propos.html">À propos</a></li>
-                        <li><a href="programmes.html">Programmes</a></li>
-                        <li><a href="contacter-nous.html" class="lien-actif">Contact</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </header>
-
+            <nav aria-label="Navigation principale">
+                <ul class="menu">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="a-propos.html">À propos</a></li>
+                    <li><a href="programmes.html">Programmes</a></li>
+                    <li><a href="contacter-nous.html" class="lien-actif">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
-
-
 
         <section class="contact">
             <div class="conteneur-contactus">
@@ -55,57 +50,47 @@
                     </ul>
                     <p><strong>Adresse :</strong> 12 rue des Palmiers, 20000 Casablanca</p>
 
-                    <img src="img/palmier.png" alt="Palmier" class="palmier-image">
-
-
+                    <img src="img/palmier.jpg" alt="Palmier" class="palmier-image">
                 </div>
 
-                <form>
-                    <div class="contact-FORM">
-
-                        <div class="contacter-nous">
-                            <h2>Contactez-nous</h2>
-                        </div>
-
-                        <div>
-                            <label for="nom">Nom</label>
-                            <input type="text" id="nom" name="nom" required>
-                        </div>
-
-
-                        <div>
-                            <label for="prenom">Prénom</label>
-                            <input type="text" id="prenom" name="prenom" required>
-                        </div>
-
-                        <div>
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div>
-
-                            <label for="telephone">Numéro de téléphone</label>
-                            <input type="tel" id="telephone" name="telephone" required>
-                        </div>
-
-                        <div>
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                        </div>
-
-                        <button type="submit" id="bottoncontact">Envoyer</button>
-
+                <form class="contact-FORM" id="contact-form">
+                    <div class="contacter-nous">
+                        <h2>Contactez-nous</h2>
                     </div>
+
+                    <div>
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" name="nom" autocomplete="family-name" required>
+                    </div>
+
+                    <div>
+                        <label for="prenom">Prénom</label>
+                        <input type="text" id="prenom" name="prenom" autocomplete="given-name" required>
+                    </div>
+
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+
+                    <div>
+                        <label for="telephone">Numéro de téléphone</label>
+                        <input type="tel" id="telephone" name="telephone" autocomplete="tel" required>
+                    </div>
+
+                    <div>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" id="bouton-contact">Envoyer</button>
+                    <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
                 </form>
 
             </div>
         </section>
 
-
-
     </main>
-
-
 
     <footer class="pied-de-page">
         <div class="conteneur">
@@ -121,7 +106,7 @@
                         <li><a href="index.html">Accueil</a></li>
                         <li><a href="a-propos.html">À propos</a></li>
                         <li><a href="programmes.html">Programmes</a></li>
-                        <li><a href="contacter-nous.html" class="lien-actif">Contact</a></li>
+                        <li><a href="contacter-nous.html">Contact</a></li>
                     </ul>
                 </nav>
             </div>
@@ -134,6 +119,7 @@
         </div>
     </footer>
 
+    <script src="contact.js" defer></script>
 </body>
 
 </html>

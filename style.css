@@ -40,7 +40,9 @@ img {
 }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
   outline: 3px solid #FF6B2C;
   outline-offset: 2px;
 }
@@ -178,9 +180,13 @@ button:focus-visible {
 .logo {
   display: flex;
   align-items: center;
-  width: 170px;
-  height: 170px;
+  height: 64px;
   color: #0F1B2D;
+}
+
+.logo img {
+  height: 100%;
+  width: auto;
 }
 
 .logo::after {
@@ -555,73 +561,223 @@ button:focus-visible {
 
 
 
-.contact-infos {
-
-  gap: 24px;
-  max-width: 600px;
-  padding: 24px;
-  background: #ffffff;
-  border: 1px solid #e5e5e5;
-  border-radius: 12px;
-  text-align: center;
-
-}
-
-.contact-FORM {
-
-  flex-direction: column;
-  display: flex;
-
-  padding: 24px;
-  background: #ffffff;
-  border: 1px solid #e5e5e5;
-  border-radius: 12px;
-  height: 570px;
-  justify-content: space-between;
-
+.contact {
+  padding: 72px 0 96px;
 }
 
 .conteneur-contactus {
-
-
   display: flex;
-  PADDING: 100PX;
+  align-items: stretch;
+  gap: 32px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
 
+.contact-infos {
+  flex: 1;
+  padding: 32px;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.contact-infos h1 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.contact-infos p {
+  margin-bottom: 16px;
+  color: #4B5563;
+}
+
+.contact-infos ul {
+  margin-bottom: 16px;
+}
+
+.contact-infos li {
+  margin-bottom: 6px;
+  color: #4B5563;
+}
+
+.contact-infos strong {
+  color: #0F1B2D;
+}
+
+.palmier-image {
+  width: 100%;
+  max-width: 340px;
+  margin: 24px auto 0;
+  border-radius: 12px;
+}
+
+.contact-FORM {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
 }
 
 .contacter-nous {
-
   text-align: center;
-
-
 }
 
-
-.contact-FORM input {
-
-  font-size: 40PX;
-
-
+.contacter-nous h2 {
+  font-size: 26px;
 }
 
-
-#bottoncontact {
-
-  background-color: #FF6B2c;
-  border: 1px solid #FF6B2C;
-  padding: 10px;
-  border-radius: 12px;
-  padding: 8px;
-
-  align-items: center;
+.contact-FORM label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F1B2D;
 }
 
-#message {
-
-
-  border-color: #FF6B2C;
-  border-radius: 12px;
-  border-width: 2px;
+.contact-FORM input,
+.contact-FORM textarea {
   width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 16px;
+  color: #1F2937;
+  background-color: #F9FAFB;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+}
 
+.contact-FORM textarea {
+  resize: vertical;
+}
+
+#bouton-contact {
+  align-self: flex-start;
+  padding: 14px 28px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+  background-color: #FF6B2C;
+  border: 1px solid #FF6B2C;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#bouton-contact:hover {
+  background-color: #F05817;
+}
+
+.form-message {
+  font-size: 14px;
+  font-weight: 600;
+  color: #047857;
+}
+
+@media (max-width: 900px) {
+  .hero-contenu,
+  .apropos-contenu,
+  .conteneur-contactus {
+    flex-direction: column;
+  }
+
+  .hero-image,
+  .apropos-image {
+    width: 100%;
+    height: 300px;
+  }
+
+  .cartes {
+    flex-wrap: wrap;
+  }
+
+  .carte {
+    flex: 1 1 calc(50% - 12px);
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 56px 0;
+  }
+
+  .en-tete-contenu {
+    height: auto;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .logo {
+    height: 52px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .hero {
+    padding: 40px 0 56px;
+  }
+
+  .hero-texte h1 {
+    font-size: 34px;
+  }
+
+  .hero-image,
+  .apropos-image {
+    height: 220px;
+  }
+
+  .chiffres {
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+  }
+
+  .chiffre + .chiffre {
+    border-left: none;
+    border-top: 1px solid #E5E7EB;
+    padding-top: 16px;
+  }
+
+  .cartes {
+    flex-direction: column;
+  }
+
+  .carte {
+    flex: none;
+  }
+
+  .valeurs {
+    flex-direction: column;
+  }
+
+  .formules {
+    margin-top: 64px;
+  }
+
+  .contact {
+    padding: 40px 0 64px;
+  }
+
+  .contact-infos,
+  .contact-FORM {
+    padding: 24px;
+  }
+
+  .pied-haut,
+  .pied-bas {
+    flex-direction: column;
+    gap: 16px;
+  }
 }
