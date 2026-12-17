@@ -4,6 +4,8 @@ Static website for a fictional gym in Casablanca, built with **HTML5** and **CSS
 
 **Live demo:** https://pinkjaguar007.github.io/brief-1-elan-fitness/
 
+![Élan Fitness home page](screenshot.png)
+
 ## Pages
 
 - `index.html` — Home: hero section, key numbers and "why Élan Fitness" cards
